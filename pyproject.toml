@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "povm-ground-states"
+version = "1.0.0"
+description = "Learning quantum ground states in the space of measurement outcomes (SIC-POVM + positivity-constrained autoregressive networks)"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Kartiek Agarwal"}]
+requires-python = ">=3.10"
+dependencies = ["torch>=2.2", "numpy>=1.24", "scipy>=1.10"]
+
+[project.optional-dependencies]
+sdp = ["cvxpy>=1.4"]
+dmrg = ["physics-tenpy>=1.0"]
+test = ["pytest>=7"]
+
+[tool.setuptools]
+packages = ["povm_gs"]
